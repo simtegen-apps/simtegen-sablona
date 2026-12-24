@@ -1,0 +1,20 @@
+{
+ "_": "GENEROVANÝ SOUBOR (py ops/otisky_vydani.py) — sha256 obsahu souborů šablony, kterým CI dává výjimku podle jména (veřejné endpointy, zápis do chráněných tabulek, migrace šablony). Soubor téhož jména s jiným obsahem se kontroluje jako vlastní kód produktu. Jen přibývá: produkt s dřívější verzí šablony musí projít, dokud ho obnova šablony nesrovná — kromě hranice databáze a zapisovatelů šablony (oddíl aktualni): ty platí jen v aktuální verzi. Oddíl soubory se ručně needituje. Oddíl repa: migrace, které jeden živý produkt už spustil v produkci (zápis do chráněné tabulky) — platí jen v tom repu, ničivé příkazy chtějí podpis vždy; přidává se jen ručně v PR, které čte člověk.",
+ "soubory": {
+  "functions/api/nahlasit.js": [
+   "65a83a2773277bf356653aa1a99714d78702762b6b5e57508a14346a84fc2422"
+  ],
+  "functions/api/podnet.js": [
+   "8610498e0935ba1400f75604d0b6e19d3bc411e4514aab7a1bbedf1e0344faf3"
+  ],
+  "functions/api/prostredi.js": [
+   "bf958e694237abb5cffffe975cb97c11f837314a12950f28ee4fab544efd47c3"
+  ],
+  "schranka_sifra.js": [
+   "8d2aea05e957cbec5e29930d89c3dbd2ce340597940f247aa5da7ee7e418f812"
+  ]
+ },
+ "aktualni": {
+  "schranka_sifra.js": "8d2aea05e957cbec5e29930d89c3dbd2ce340597940f247aa5da7ee7e418f812"
+ }
+}
